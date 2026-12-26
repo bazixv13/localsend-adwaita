@@ -37,7 +37,7 @@ rand = "0.10"
 mime_guess = "2"
 socket2 = { version = "0.6", features = ["all"] }
 libc = "0.2"
-if-addrs = "0.15"
+if-addrs = "0.16"
 ksni = { version = "0.3.7", default-features = false, features = ["blocking", "async-io"] }
 
 zbus = "5"
